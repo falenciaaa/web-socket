@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "5EE4pHHSMAcNfrATjfNZupLNeVZmO6uWNNoMQdWpzUo=",
+  "Source": "WsApp",
+  "BasePath": "_content/WsApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
